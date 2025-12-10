@@ -1,0 +1,14 @@
+name: Schedule Jobs
+
+on:
+   schedule:
+     - cron: "0 0 * * *"
+
+jobs:
+  run-script:
+    runs-on: ubunto-latest
+
+
+    steps:
+      - name: print massege
+        run: echo "this schedule made by maaz"
